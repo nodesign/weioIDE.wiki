@@ -33,9 +33,6 @@ Virtual environment is desactivated by :
 ```
 $ deactivate
 ```
-And to delete 
-```
-$ rmvirtualenv venv
-```
+
 
 
