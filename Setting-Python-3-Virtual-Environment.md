@@ -19,3 +19,19 @@ New python executable in /Users/ukicar/workNow/nodesign/WeIO/weio/weioIDE/python
 Not overwriting existing python script /Users/ukicar/workNow/nodesign/WeIO/weio/weioIDE/pythonDependencies/venv/bin/python (you must use /Users/ukicar/workNow/nodesign/WeIO/weio/weioIDE/pythonDependencies/venv/bin/python3.5)
 Installing setuptools, pip, wheel...done.
 ```
+To begin using the virtual environment, it needs to be activated:
+```
+$ source venv/bin/activate
+(venv) MacBook-Pro-de-Uros-2:pythonDependencies ukicar$
+```
+Now in the shell you have (venv) prefix that tells you that you are using virtual environment and it's safe to do all installations that are required. Keeping all that is needed in only one folder is extremely useful for developing and embedding modules in hardware. 
+Virtual environment is desactivated by 👍 
+```
+$ deactivate
+```
+And to delete 
+```
+$ rmvirtualenv venv
+```
+
+
