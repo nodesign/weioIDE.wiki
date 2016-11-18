@@ -4,10 +4,10 @@ Python 3 is used in WeIO IDE project for backend server. As version 3 is not yet
 
 ```
 $ pip install virtualenv
-$ mkdir pythonDependencies
-$ cd pythonDependencies
+$ cd yourProject
 $ virtualenv venv
 ```
+It will create venv folder in ./
 Now you have to choose your Python version that you wanna use
 
 ```
