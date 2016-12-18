@@ -5,10 +5,10 @@ WeIO IDE has two servers, http for all html contents and websocket server for ba
 
 Configuration file [points](https://github.com/nodesign/weioIDE/blob/master/server/weioConfig.json#L3) to root directory where all projects are stored. It's extremely useful to have one directory to store all your projects. That way it's easier to make updates specially if your projects are in embedded electronics.
  
-Client will never know for absolute path of your projects. ONLY server knows for absolute path. Client only operates with relative addresses. This approach simplifies development and avoids security issues.
+Client will never know for absolute path of your projects. ONLY server knows for the absolute path. Client only operates with relative addresses. This approach simplifies development and avoids security issues.
 
 # Run it in every language
-Each project in weioIDE needs to have one [configuration file](https://github.com/nodesign/weioIDE/blob/master/projects/pythonRunner/projectConfig.toml) written in TOML, it's easy to understand and to modify. This file describes what will happen when user click on Play button. It's dedicated to users so they can modify it. There is no language preference here. Even if you want to compile something in C, you can, just write your makefile and write the instruction in TOML to call it.
+Each project in weioIDE needs to have one [configuration file](https://github.com/nodesign/weioIDE/blob/master/projects/pythonRunner/projectConfig.toml) written in TOML that is easy to understand and to modify. This file describes what will happen when user click on Play button. It's dedicated to users so they can modify it. There is no language preference here. Even if you want to compile something in C, you can, just write your makefile and write the instruction in TOML to call it.
 
 On Play button node server spawns one process and keeps his PID in memory. If you click on Stop button node server will kill (SIGTERM) running process using it's PID. However if you click again on Play and process is not yet finished than server will kill it violently (SIGKILL).
 
