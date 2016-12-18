@@ -12,4 +12,4 @@ Each project in weioIDE needs to have one [configuration file](https://github.co
 
 On Play button node server spawns one process and keeps his PID in memory. If you click on Stop button node server will kill (SIGTERM) running process using it's PID. However if you click again on Play and process is not yet finished than server will kill it violently (SIGKILL).
 
-Stdout and Stderr are streamed in realtime to the client application. Users must make attention here that their outputs are non-buffered, otherwise stdout will be flushed once buffer is full. We really don't want that. For Python users it's easy to propose [unbuffered execution using -u parameter](https://github.com/nodesign/weioIDE/blob/master/projects/pythonRunner/projectConfig.toml#L2).
+Stdout and Stderr are streamed in realtime to the client application. Users must make attention here that their outputs are non-buffered, otherwise stdout will be flushed once buffer is full. We really don't want that. For Python users it's easy to demand [unbuffered execution using -u parameter](https://github.com/nodesign/weioIDE/blob/master/projects/pythonRunner/projectConfig.toml#L2).
